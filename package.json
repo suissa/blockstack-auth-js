@@ -43,9 +43,9 @@
   },
   "homepage": "https://github.com/blockstack/blockchain-auth-js#readme",
   "dependencies": {
-    "base64url": "^1.0.4",
+    "base64url": "^3.0.1",
     "ecdsa-sig-formatter": "^1.0.2",
-    "elliptic": "^5.1.0",
+    "elliptic": "^6.6.1",
     "elliptic-curve": "^0.1.0",
     "hasprop": "0.0.3",
     "jwt-js": "^0.4.2",
